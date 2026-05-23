@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Product Display System</title>
+</head>
+<body>
+    <h1>Online Product Display System</h1>
+
+    <h2>Product List</h2>
+
+    {% for product in products %}
+        <p>{{ product.name }} - ₱{{ product.price|floatformat:0 }}</p>
+    {% empty %}
+        <p>No products available.</p>
+    {% endfor %}
+</body>
+</html>
